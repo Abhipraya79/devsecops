@@ -4,14 +4,33 @@ Dokumentasi Praktikum DevOps & Proyek AxonAppRepositori ini berisi kode sumber a
 
 
 ├── AxonApp_backend/                           # Kode sumber layanan backend AxonApp
+
+
 ├── AxonApp_frontend/                          # Kode sumber antarmuka frontend AxonApp
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab1_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab2_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab3_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab4_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab5_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab6_Devops.md
+
+
 ├── 312664034_ZhulvaPriyaAbhipraya_Bab6_7.md
+
 ├── alur-praktikum-bab8.md                     # Panduan & alur praktikum Bab 8 (DevSecOps)
+
 ├── Link_Video_Demo_Youtube_Ujian_Praktik.md   # Tautan video demonstrasi ujian praktik
+
 └── README.md
