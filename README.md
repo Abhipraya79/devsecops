@@ -1,5 +1,9 @@
-Dokumentasi Praktikum DevOps & Proyek AxonAppRepositori ini berisi kode sumber aplikasi (AxonApp) beserta seluruh laporan praktikum mata kuliah DevOps / DevSecOps (Bab 1 hingga Bab 8) dan demonstrasi aplikasi.Informasi MahasiswaNama: Zhulva Priya AbhiprayaNRP / NIM: 312664034Mata Kuliah: Praktikum DevOps / DevSecOpsStruktur Repositori.
+Dokumentasi Praktikum DevOps & Proyek AxonAppRepositori ini berisi kode sumber aplikasi (AxonApp) beserta seluruh laporan praktikum mata kuliah DevOps / DevSecOps (Bab 1 hingga Bab 8) dan demonstrasi aplikasi. 
 
+Informasi 
+Mahasiswa Nama: Zhulva Priya AbhiprayaNRP / NRP: 312664034 
+
+Mata Kuliah: Praktikum DevOps / DevSecOpsStruktur Repositori.
 
 
 
