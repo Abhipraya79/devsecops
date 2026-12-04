@@ -1,0 +1,3 @@
+# Abaikan file PDF agar tidak ikut ter-push ke repository
+*.pdf
+dokumentasi_pdf/
